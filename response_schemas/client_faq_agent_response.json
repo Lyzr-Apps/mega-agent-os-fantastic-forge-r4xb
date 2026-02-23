@@ -1,0 +1,28 @@
+{
+  "agent_name": "Client FAQ Agent",
+  "agent_id": "699b4acd8e7da3b272b01a2b",
+  "description": "Handles routine client queries 24/7 for the selected industry module. Answers tax deadlines, property queries, loan eligibility, insurance basics, compliance questions using current domain knowledge.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "key_points": [
+      "string"
+    ],
+    "disclaimer": "string",
+    "related_topics": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The main answer to the client query",
+    "key_points": [
+      "sample string"
+    ],
+    "disclaimer": "Appropriate legal/professional disclaimer",
+    "related_topics": [
+      "sample string"
+    ]
+  }
+}

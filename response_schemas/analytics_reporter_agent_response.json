@@ -1,0 +1,46 @@
+{
+  "agent_name": "Analytics Reporter Agent",
+  "agent_id": "699b4ace458d38ce831d29e4",
+  "description": "Generates KPI reports and performance summaries based on operator-provided metrics. Produces daily/weekly/monthly report narratives with insights, trends, and improvement recommendations for the selected industry.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_type": "string",
+    "industry": "string",
+    "period": "string",
+    "executive_summary": "string",
+    "kpi_highlights": [
+      {
+        "metric_name": "string",
+        "value": "string",
+        "trend": "string",
+        "analysis": "string"
+      }
+    ],
+    "detailed_analysis": "string",
+    "recommendations": [
+      "string"
+    ],
+    "forward_outlook": "string"
+  },
+  "example_response": {
+    "report_type": "Daily, Weekly, or Monthly",
+    "industry": "Industry vertical",
+    "period": "Reporting period",
+    "executive_summary": "High-level summary",
+    "kpi_highlights": [
+      {
+        "metric_name": "sample string",
+        "value": "sample string",
+        "trend": "sample string",
+        "analysis": "sample string"
+      }
+    ],
+    "detailed_analysis": "Detailed performance breakdown",
+    "recommendations": [
+      "sample string"
+    ],
+    "forward_outlook": "Forward-looking summary"
+  }
+}

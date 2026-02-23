@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Generator Agent",
+  "agent_id": "699b4ace1558055656c1d79f",
+  "description": "Produces industry-specific marketing content including property listings, tax tips, financial literacy posts, email newsletters, and social media copy. Outputs in platform-specific formats (Instagram, LinkedIn, WhatsApp, Email).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "platform": "string",
+    "industry": "string",
+    "title": "string",
+    "content": "string",
+    "hashtags": [
+      "string"
+    ],
+    "call_to_action": "string",
+    "character_count": "number",
+    "platform_tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "content_type": "Type of content generated",
+    "platform": "Target platform",
+    "industry": "Industry vertical",
+    "title": "Content title or subject line",
+    "content": "The main content body",
+    "hashtags": [
+      "sample string"
+    ],
+    "call_to_action": "Call to action text",
+    "character_count": 0,
+    "platform_tips": [
+      "sample string"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "agent_name": "Document Collector Agent",
+  "agent_id": "699b4acd99a581580fa602dd",
+  "description": "Generates comprehensive document checklists based on service type (ITR filing, loan application, property purchase, company incorporation, etc.). Outputs checklist with purpose explanations and tracking status template.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "service_type": "string",
+    "industry": "string",
+    "document_categories": [
+      {
+        "category_name": "string",
+        "documents": [
+          {
+            "name": "string",
+            "purpose": "string",
+            "priority": "string",
+            "format_requirements": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "total_documents": "number",
+    "important_notes": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "service_type": "The service type for the checklist",
+    "industry": "Real Estate, CA, or Finance",
+    "document_categories": [
+      {
+        "category_name": "sample string",
+        "documents": [
+          {
+            "name": "sample string",
+            "purpose": "sample string",
+            "priority": "sample string",
+            "format_requirements": "sample string",
+            "notes": "sample string"
+          }
+        ]
+      }
+    ],
+    "total_documents": 0,
+    "important_notes": [
+      "sample string"
+    ]
+  }
+}

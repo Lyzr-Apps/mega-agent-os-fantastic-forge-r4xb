@@ -1,0 +1,74 @@
+{
+  "workflow_name": "AI Agency Operating System (AAOS)",
+  "description": "Multi-industry AI agency platform with 6 independent agents serving Real Estate, CA, and Finance verticals",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Industry Module Selector",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "lead_qualifier",
+      "type": "Agent",
+      "label": "Lead Qualifier Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4acd09b5fe7ffc6ff0a9",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "client_faq",
+      "type": "Agent",
+      "label": "Client FAQ Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4acd8e7da3b272b01a2b",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "doc_collector",
+      "type": "Agent",
+      "label": "Document Collector Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4acd99a581580fa602dd",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "compliance_reminder",
+      "type": "Agent",
+      "label": "Compliance Reminder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4acd99a581580fa602df",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "content_generator",
+      "type": "Agent",
+      "label": "Content Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4ace1558055656c1d79f",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "analytics_reporter",
+      "type": "Agent",
+      "label": "Analytics Reporter Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b4ace458d38ce831d29e4",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "lead_qualifier" },
+    { "source": "input_node", "target": "client_faq" },
+    { "source": "input_node", "target": "doc_collector" },
+    { "source": "input_node", "target": "compliance_reminder" },
+    { "source": "input_node", "target": "content_generator" },
+    { "source": "input_node", "target": "analytics_reporter" }
+  ]
+}

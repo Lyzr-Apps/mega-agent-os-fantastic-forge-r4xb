@@ -1,0 +1,62 @@
+{
+  "agent_name": "Compliance Reminder Agent",
+  "agent_id": "699b4acd99a581580fa602df",
+  "description": "Generates upcoming compliance deadlines and reminder schedules for a given client type and entity. Covers Income Tax, GST, ROC, RERA, RBI, SEBI, and IRDAI deadlines with penalty information for missed dates.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "entity_type": "string",
+    "client_category": "string",
+    "deadlines": [
+      {
+        "name": "string",
+        "due_date": "string",
+        "regulatory_body": "string",
+        "penalty": "string",
+        "urgency": "string",
+        "description": "string"
+      }
+    ],
+    "reminder_schedule": [
+      {
+        "deadline_name": "string",
+        "reminders": [
+          {
+            "days_before": "number",
+            "reminder_date": "string",
+            "action": "string"
+          }
+        ]
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "entity_type": "Type of entity",
+    "client_category": "Category of the client",
+    "deadlines": [
+      {
+        "name": "sample string",
+        "due_date": "sample string",
+        "regulatory_body": "sample string",
+        "penalty": "sample string",
+        "urgency": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "reminder_schedule": [
+      {
+        "deadline_name": "sample string",
+        "reminders": [
+          {
+            "days_before": 0,
+            "reminder_date": "sample string",
+            "action": "sample string"
+          }
+        ]
+      }
+    ],
+    "summary": "Overall compliance summary"
+  }
+}

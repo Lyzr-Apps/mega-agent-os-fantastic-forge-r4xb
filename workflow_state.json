@@ -1,0 +1,75 @@
+{
+  "workflow_name": "AI Agency Operating System (AAOS)",
+  "status": "complete",
+  "created_at": "2026-02-22",
+  "agents": {
+    "lead_qualifier": {
+      "agent_id": "699b4acd09b5fe7ffc6ff0a9",
+      "name": "Lead Qualifier Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/lead_qualifier_agent_response.json"
+    },
+    "client_faq": {
+      "agent_id": "699b4acd8e7da3b272b01a2b",
+      "name": "Client FAQ Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "type": "text",
+      "response_schema_file": "response_schemas/client_faq_agent_response.json"
+    },
+    "doc_collector": {
+      "agent_id": "699b4acd99a581580fa602dd",
+      "name": "Document Collector Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/document_collector_agent_response.json"
+    },
+    "compliance_reminder": {
+      "agent_id": "699b4acd99a581580fa602df",
+      "name": "Compliance Reminder Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/compliance_reminder_agent_response.json"
+    },
+    "content_generator": {
+      "agent_id": "699b4ace1558055656c1d79f",
+      "name": "Content Generator Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "type": "text",
+      "response_schema_file": "response_schemas/content_generator_agent_response.json"
+    },
+    "analytics_reporter": {
+      "agent_id": "699b4ace458d38ce831d29e4",
+      "name": "Analytics Reporter Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "type": "text",
+      "response_schema_file": "response_schemas/analytics_reporter_agent_response.json"
+    }
+  },
+  "agent_ids": [
+    "699b4acd09b5fe7ffc6ff0a9",
+    "699b4acd8e7da3b272b01a2b",
+    "699b4acd99a581580fa602dd",
+    "699b4acd99a581580fa602df",
+    "699b4ace1558055656c1d79f",
+    "699b4ace458d38ce831d29e4"
+  ]
+}

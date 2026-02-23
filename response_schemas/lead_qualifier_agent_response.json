@@ -1,0 +1,42 @@
+{
+  "agent_name": "Lead Qualifier Agent",
+  "agent_id": "699b4acd09b5fe7ffc6ff0a9",
+  "description": "Qualifies incoming leads across Real Estate, CA, and Finance verticals. Asks structured qualifying questions based on selected industry, scores leads as Hot/Warm/Cold, and outputs a structured lead profile with recommended actions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "lead_score": "string",
+    "industry": "string",
+    "contact_summary": "string",
+    "intent_signals": [
+      "string"
+    ],
+    "budget_indicator": "string",
+    "timeline": "string",
+    "pain_points": [
+      "string"
+    ],
+    "recommended_actions": [
+      "string"
+    ],
+    "qualification_summary": "string"
+  },
+  "example_response": {
+    "lead_score": "Hot, Warm, or Cold",
+    "industry": "Real Estate, CA, or Finance",
+    "contact_summary": "Brief summary of the lead contact",
+    "intent_signals": [
+      "sample string"
+    ],
+    "budget_indicator": "Budget range or indicator",
+    "timeline": "Expected timeline for action",
+    "pain_points": [
+      "sample string"
+    ],
+    "recommended_actions": [
+      "sample string"
+    ],
+    "qualification_summary": "Overall qualification summary paragraph"
+  }
+}
